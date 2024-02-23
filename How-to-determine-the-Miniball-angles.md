@@ -15,7 +15,7 @@ If you need to update the channel mapping, energy calibration or segment swaps, 
 By adding the `-anglefit` flag in the previous step, `mb_sort` will have automatically tried to fit all of the Doppler-shifted 440 keV peaks coming from the 23Na in each of the segments. The result of these fits is written to a PDF file (peak_fits.pdf) for visual inspection of the quality, and a text file (22Ne_fitted_energies.dat) that can be used to refine the fitting procedure.
 It is sensible at this point to make a copy of the text file and edit or remove any data where the fit has failed, after inspection the results in the PDF file. 
 
-![An example of the Doppler-shifted 440 keV peak, fitted by mb_sort](https://github.com/Miniball/MiniballSort/blob/doc/peak_fit_22Ne.png)
+![An example of the Doppler-shifted 440 keV peak, fitted by mb_sort](../blob/main/doc/peak_fit_22Ne.png?raw=true)
 
 ### Improve the angle determination
 Now that you have refined your results from the peak fitting, you can re-run the angle determination using the peak energies in the text file. To do this, you can remove the raw data input to `mb_sort` and instead pass the peak energies using the `-angledata` flag, as shown below:
