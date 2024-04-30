@@ -366,7 +366,7 @@ This file contains a list of Doppler-shifted peak energies and errors for each s
 
 ### 22Ne energies file with phi contraints (`-angledata`)
 
-As above but now with phi angle constraints from the Coulex data.
+As above but now with phi angle constraints from the Coulex data. Note that it is possible that some segments can have phi contraints, while others do not.
 
 ```
 0	0	1	410.189	0.0575593	133	7
