@@ -24,6 +24,8 @@ mb_sort -s <settings file> -r <reaction file> -anglefit -angledata <22Ne_fitted_
 ```
 One no longer needs to pass the calibration file or the `-ebis` flag, since the raw data is not resorted.
 
+You can change the starting values of the fit by updating the values in the reaction file that is passed to `mb_sort`. You can change the `MiniballCluster` parameters there to refine the angles, but also change the beam energy and/or target thickness, for example.
+
 The results of the angle fit will be displayed in a PDF file (position_cal.pdf) for visual inspection. Here you can see a number of representations of the data; primarily, the calculated and experimental energies for all segments where data is provided and the corresponding residuals.
 
 ![Comparison between experimental and calculated Doppler-shifted energies for each segment](../blob/main/doc/angle_fit_energy.png?raw=true)
@@ -32,6 +34,22 @@ The results of the angle fit will be displayed in a PDF file (position_cal.pdf) 
 One can also see representations of the segment positions in the theta-phi plane, as well as the x-y and x-z planes.
 
 ![A representation of all segment positions in the theta-phi plane as determined by the fit routine](../blob/main/doc/angle_fit_positions.png?raw=true)
+
+### Constrain the phi angles of the segments
+
+A further constraint on the angle fit can come from the phi angle of the segments. This cannot be independently determined using the 22Ne(d,n) data, so you must use some Coulex data to do this, e.g. 22Ne on 196Pt, or your favourite RIB experiment. You can sort determine the phi angle from the data by setting the `Histograms.SegmentPhi` option in the reaction file to `true` and finding the optimal energy resolution for each and every segment.
+
+These contraints can be added to the `-angledata` input file for each segment, so that it has the following format:
+```
+cluster crystal segment energy_keV energy_error phi_angle_deg phi_error
+```
+
+Segments without a phi constrain have the following format:
+```
+cluster crystal segment energy_keV energy_error
+```
+
+Then you can pass the file back into `mb_sort` as before to perform a new fit of the angles.
 
 
 ## Input file description
