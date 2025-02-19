@@ -1,5 +1,3 @@
-# Welcome to the MiniballSort wiki!
-
 ## Basic introduction and sorting philosophy
 
 There are three phases:
