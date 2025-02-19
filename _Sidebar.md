@@ -4,7 +4,7 @@
 ### [Settings file](SettingsFile)
 ### [Calibration file](CalibrationFile)
 ### [Reaction file](ReactionFile)
-### [Examples][Input-files]
+### [Examples](Input-files)
 ## Output files
 ### [Raw ROOT file](RawRootFile)
 ### [Events ROOT file](EventRootFile)
