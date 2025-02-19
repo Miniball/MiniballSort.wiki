@@ -1,0 +1,132 @@
+## Reaction file parameters
+
+### Beam parameters
+`BeamA` - atomic mass of beam
+`BeamZ` - atomic number of beam
+`BeamEx` - excitation energy of a state in the beam [keV]
+`BeamE` - beam energy [keV]
+
+### Target parameters
+`TargetA` - atomic mass of target
+`TargetZ` - atomic number of target
+`TargetEx` - excitation energy of a state in the target [keV]
+
+### Ejectile parameters (beam-like)
+`EjectileA` - atomic mass of ejectile
+`EjectileZ` - atomic number of ejectile
+`EjectileEx` - excitation energy of a state in the recoil [keV]
+
+### Recoil parameters (target-like)
+RecoilA - atomic mass of recoil
+RecoilZ - atomic number of recoil
+RecoilEx - excitation energy of a state in the recoil [keV]
+
+### Cuts - these are root TCut instances in a .root file
+EjectileCut.File - filename containing cut
+EjectileCut.Name - name of cut (default = "CUTG")
+RecoilCut.File - filename containing cut
+RecoilCut.Name - name of cut (default = "CUTG")
+TransferCut.File - filename containing cut
+TransferCut.Name - name of cut (default = "CUTG")
+
+### Modes
+
+`DopplerMode` - different modes for doppler correction (default = 1)
+0 = use angles and two-body kinematics at the centre of the target,
+1 = like 0, but corrected for energy loss though the back of the target,
+2 = use energy of particle in the CD detector,
+3 = like 2, but corrected for energy loss in dead-layer and back of the target
+
+`LaserMode` - laser mode (default = 2) - note that on and off may be inverted by hardware
+0 = only laser off,
+1 = only laser on,
+2 = both laser on and off
+
+### Set on/off windows
+`EBIS.On` - time from zero to this value is on window [ns] (default = 1.2e6)
+`EBIS.Off` - time from end of on window until this value is off window [ns] (default = 2.52e7)
+`EBIS.FillRatio` = ratio of on and off window (default = EBIS.On / (EBIS.Off - EBIS.On))
+
+### Cut on time between proton impact and beam pulse
+T1.Cut - boolean to select whether there's a cut on time between T1 and EBIS
+T1.Min - start of T1 cut [ns] (default = 0)
+T1.Max - end of T1 cut [ns] (default = 1.2e9)
+
+### Histogramming options
+Events.ParticleGammaOnly - boolean: if true, only particle gamma coincidences are histogrammed (default = false)
+Histograms.SegmentPhi - boolean: if true turn on histograms for segment phi (default = false)
+Histograms.ByCrystal - boolean: if true turn on histograms by crystal (default = false)
+Histograms.BySector - boolean: if true turn on sector-by-sector histograms for particles (default = false)
+Histograms.GammaGamma - boolean: if true turn on histograms for gamma-gamma (default = false)
+Histograms.Electron - boolean: if true turn on histograms for electrons (default = false)
+Histograms.ElectronGamma - boolean: if true turn on histograms for electron-gamma (default = false)
+Histograms.BeamDump - boolean: if true turn on histograms for beam dump (default = true)
+Histograms.IonChamber - boolean: if true turn on histograms for ionisation chamber (default = false)
+Histograms.Gamma.Bins - number of bins in gamma-ray spectra (default = 6000)
+Histograms.Gamma.Min - lower energy limit of gamma-ray spectra [keV] (default = -0.5)
+Histograms.Gamma.Max - upper energy limit of gamma-ray spectra [keV] (default = 5999.5)
+Histograms.Electron.Bins - number of bins in electron spectra (default = 2000)
+Histograms.Electron.Min - lower energy limit of electron spectra [keV] (default = -0.5)
+Histograms.Electron.Max - upper energy limit of electron spectra [keV] (default = 1999.5)
+Histograms.Particle.Bins - number of bins in particle spectra (default = 2000)
+Histograms.Particle.Min - lower energy limit of particle spectra [keV] (default = -0.5)
+Histograms.Particle.Max - upper energy limit of particle spectra [keV] (default depends on beam energy)
+
+### Prompt/random windows
+ParticleGamma_PromptTime.Min - lower limit for particle-gamma prompt window [bins] (default = -300)
+ParticleGamma_PromptTime.Max - upper limit for particle-gamma prompt window [bins] (default = 300)
+ParticleGamma_RandomTime.Min - lower limit for particle-gamma random window [bins] (default = 600)
+ParticleGamma_RandomTime.Max - upper limit for particle-gamma random window [bins] (default = 1200)
+ParticleGamma_FillRatio - factor to prompt to random for particle-gamma
+
+GammaGamma_PromptTime.Min - lower limit for gamma-gamma prompt window [bins] (default = -250)
+GammaGamma_PromptTime.Max - upper limit for gamma-gamma prompt window [bins] (default = 250)
+GammaGamma_RandomTime.Min - lower limit for gamma-gamma random window [bins] (default = 500)
+GammaGamma_RandomTime.Max - upper limit for gamma-gamma random window [bins] (default = 1000)
+GammaGamma_FillRatio - factor to prompt to random for gamma-gamma
+
+ParticleParticle_PromptTime.Min - lower limit for particle-particle prompt window [bins] (default = -200)
+ParticleParticle_PromptTime.Max - upper limit for particle-particle prompt window [bins] (default = 200)
+ParticleParticle_RandomTime.Min - lower limit for particle-particle random window [bins] (default = 400)
+ParticleParticle_RandomTime.Max - upper limit for particle-particle random window [bins] (default = 800)
+ParticleParticle_FillRatio - factor to prompt to random for particle-particle
+
+ElectronElectron_PromptTime.Min - lower limit for electron-electron prompt window [bins] (default = -200)
+ElectronElectron_PromptTime.Max - upper limit for electron-electron prompt window [bins] (default = 200)
+ElectronElectron_RandomTime.Min - lower limit for electron-electron random window [bins] (default = 400)
+ElectronElectron_RandomTime.Max - upper limit for electron-electron random window [bins] (default = 800)
+ElectronElectron_FillRatio - factor to prompt to random for electron-electron
+
+GammaElectron_PromptTime.Min - lower limit for gamma-electron prompt window [bins] (default = -200)
+GammaElectron_PromptTime.Max - upper limit for gamma-electron prompt window [bins] (default = 200)
+GammaElectron_RandomTime.Min - lower limit for gamma-electron random window [bins] (default = 400)
+GammaElectron_RandomTime.Max - upper limit for gamma-electron random window [bins] (default = 800)
+GammaElectron_FillRatio - factor to prompt to random for gamma-electron
+
+ParticleElectron_PromptTime.Min - lower limit for particle-electron prompt window [bins] (default = -200)
+ParticleElectron_PromptTime.Max - upper limit for particle-electron prompt window [bins] (default = 200)
+ParticleElectron_RandomTime.Min - lower limit for particle-electron random window [bins] (default = 400)
+ParticleElectron_RandomTime.Max - upper limit for particle-electron random window [bins] (default = 800)
+ParticleElectron_FillRatio - factor to prompt to random for particle-electron
+
+### CD geometry
+CD_i.Distance - distance beween target and ith CD [mm]
+CD_i.PhiOffset - rotation of ith CD around beam axis [deg]
+CD_i.DeadLayer - dead layer of ith CD [mm] (default = 0.0007)
+
+### Target geometry
+TargetThickness - target thickness [mg/cm^2]
+TargetOffset.X - offset of target in vertical direction [mm] (default = 0)
+TargetOffset.Y - offset of target in horizontal y direction [mm] (default = 0)
+TargetOffset.Y - offset of target along beam direction [mm] (default = 0)
+
+### Miniball geometry
+MiniballGeometry.Type - (default = 1)
+MiniballCluster_i.R - distance of tip of ith cluster to target [mm]
+MiniballCluster_i.Theta - theta angle of ith cluster [deg]
+MiniballCluster_i.Phi - phi angle of ith cluster [deg]
+MiniballCluster_i.Alpha - alpha angle of ith cluster [deg]
+
+### Spede geometry
+Spede.Distance - distance to target [mm] (default = -30) negative = backwards direction
+Spede.PhiOffset - phi rotation [deg] (default = 0)
