@@ -5,6 +5,7 @@ There are three phases:
 1. Convert the raw data into a time ordered root tree
 1. Event building
 1. Histogramming
+
 The first two steps are run on each raw data file independently, while the histogramming combines all the runs and subruns into a single output file.
 
 These need three input files:
