@@ -1,5 +1,5 @@
-# [Home]
-# [Input Files]
-## [SettingsFile]
-## [CalibrationFile]
-## [ReactionFile]
+# [Home](Home)
+## [Input Files](InputFiles)
+### [Settings file](SettingsFile)
+### [Calibration file](CalibrationFile)
+### [Reaction file](ReactionFile)
