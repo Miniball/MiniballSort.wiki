@@ -1,7 +1,7 @@
 # [Home](Home)
 ## [Introduction](Introduction)
 ## Input files
-### [Overview](Input files)
+### [Overview](Input-files)
 ### [Settings file](SettingsFile)
 ### [Calibration file](CalibrationFile)
 ### [Reaction file](ReactionFile)
