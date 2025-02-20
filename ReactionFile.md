@@ -78,31 +78,26 @@
 * `ParticleGamma_RandomTime.Min` - lower limit for particle-gamma random window [bins] (default = 600)
 * `ParticleGamma_RandomTime.Max` - upper limit for particle-gamma random window [bins] (default = 1200)
 * `ParticleGamma_FillRatio` - factor to prompt to random for particle-gamma
-
 * `GammaGamma_PromptTime.Min` - lower limit for gamma-gamma prompt window [bins] (default = -250)
 * `GammaGamma_PromptTime.Max` - upper limit for gamma-gamma prompt window [bins] (default = 250)
 * `GammaGamma_RandomTime.Min` - lower limit for gamma-gamma random window [bins] (default = 500)
 * `GammaGamma_RandomTime.Max` - upper limit for gamma-gamma random window [bins] (default = 1000)
 * `GammaGamma_FillRatio` - factor to prompt to random for gamma-gamma
-
 * `ParticleParticle_PromptTime.Min` - lower limit for particle-particle prompt window [bins] (default = -200)
 * `ParticleParticle_PromptTime.Max` - upper limit for particle-particle prompt window [bins] (default = 200)
 * `ParticleParticle_RandomTime.Min` - lower limit for particle-particle random window [bins] (default = 400)
 * `ParticleParticle_RandomTime.Max` - upper limit for particle-particle random window [bins] (default = 800)
 * `ParticleParticle_FillRatio` - factor to prompt to random for particle-particle
-
 * `ElectronElectron_PromptTime.Min` - lower limit for electron-electron prompt window [bins] (default = -200)
 * `ElectronElectron_PromptTime.Max` - upper limit for electron-electron prompt window [bins] (default = 200)
 * `ElectronElectron_RandomTime.Min` - lower limit for electron-electron random window [bins] (default = 400)
 * `ElectronElectron_RandomTime.Max` - upper limit for electron-electron random window [bins] (default = 800)
 * `ElectronElectron_FillRatio` - factor to prompt to random for electron-electron
-
 * `GammaElectron_PromptTime.Min` - lower limit for gamma-electron prompt window [bins] (default = -200)
 * `GammaElectron_PromptTime.Max` - upper limit for gamma-electron prompt window [bins] (default = 200)
 * `GammaElectron_RandomTime.Min` - lower limit for gamma-electron random window [bins] (default = 400)
 * `GammaElectron_RandomTime.Max` - upper limit for gamma-electron random window [bins] (default = 800)
 * `GammaElectron_FillRatio` - factor to prompt to random for gamma-electron
-
 * `ParticleElectron_PromptTime.Min` - lower limit for particle-electron prompt window [bins] (default = -200)
 * `ParticleElectron_PromptTime.Max` - upper limit for particle-electron prompt window [bins] (default = 200)
 * `ParticleElectron_RandomTime.Min` - lower limit for particle-electron random window [bins] (default = 400)
