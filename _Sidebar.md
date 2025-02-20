@@ -5,6 +5,7 @@
 ### [[Compile]]
 ### [[Execute]]
 ### [[Dependencies]]
+### [Doxygen Documentation](https://miniball.github.io/MiniballSort/)
 
 ## Input files
 ### [Settings file](SettingsFile)
