@@ -11,7 +11,7 @@ The settings file tells MiniballSort about the hardware configuration, so it kno
 
 * `FebexDataOnly` - currently ignored, but was intended for debugging purposes, particularly in the case that the HI-REX data enters the MIDAS data stream in the future and breaks some compatibility in format.
 
-`MbsEventSort` - When the DAQ ran in MBS mode for the 2022 physics campaign, the readout was triggered and each had an EventID assigned. Enabling this flag sorts the MBS data by this EventID rather than by absolute timestamp (default: true). It has no effect for MED data or MIDAS data. 
+* `MbsEventSort` - When the DAQ ran in MBS mode for the 2022 physics campaign, the readout was triggered and each had an EventID assigned. Enabling this flag sorts the MBS data by this EventID rather than by absolute timestamp (default: true). It has no effect for MED data or MIDAS data. 
 
 * `DataBlockSize` - The size of the data block size written by the MIDAS TapeServer (default: 0x10000 = 64 kB).
 
