@@ -22,4 +22,4 @@ After the first step you have a [raw root file](RawRootFile) with calibrated and
 
 The second step produces an [event root file](EventRootFile).
 
-The final step produces the [final histograms](FinalHistograms).
+The final step produces the [final histograms](HistRootFile).
