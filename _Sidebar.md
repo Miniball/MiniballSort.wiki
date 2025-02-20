@@ -18,5 +18,5 @@
 ### [Events ROOT file](EventRootFile)
 ### [Histrograms ROOT file](HistRootFile)
 
-## How to guides
+## User guides
 ### [How to determine the Miniball angles](How-to-determine-the-Miniball-angles)
