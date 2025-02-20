@@ -5,8 +5,8 @@ The final histogram file has several directories of histograms. Some may be abse
       * `ebis_td_particle` - Particle time with respect to EBIS
       * `gamma_particle_td` - Gamma-ray - Particle time difference
       * `gamma_particle_E_vs_td` - Gamma-ray - Particle time difference versus gamma-ray energy
-      * `gamma_particle_td_sec`<i>i</i> - Gamma-ray - Particle time difference for CD sector <i>i</i> = 0, 1, 2, 3
-      * `gamma_particle_E_vs_td_sec`<i>i</i> - Gamma-ray - Particle time difference versus gamma-ray energy for CD sector <i>i</i> = 0, 1, 2, 3
+      * `gamma_particle_td_sec<i>` - Gamma-ray - Particle time difference for CD sector `<i>` = 0, 1, 2, 3
+      * `gamma_particle_E_vs_td_sec<i>` - Gamma-ray - Particle time difference versus gamma-ray energy for CD sector `<i>` = 0, 1, 2, 3
       * `gamma_gamma_td` - Gamma-ray - Gamma-ray time difference
       * `gamma_electron_td` - Gamma-ray - Electron time difference
       * `electron_electron_td` - Electron - Electron time difference
@@ -48,16 +48,16 @@ The final histogram file has several directories of histograms. Some may be abse
       * `pE_theta_recoil`   Particle energy singles, gated on recoil
       * `pE_theta_2p_ejectile` - Particle energy singles, gated on ejectile with 2-particle condition
       * `pE_theta_2p_recoil` - Particle energy singles, gated on recoil with 2-particle condition
-      * `pE_theta_sec<i>i</i>` - Particle energy singles for sector <i>i</i> = 0, 1, 2, 3
-      * `pE_theta_coinc_sec<i>i</i>` - Particle energy in coincidence with a gamma ray for sector <i>i</i> = 0, 1, 2, 3
-      * `pE_theta_ejectile_sec<i>i</i>` - Particle energy singles, gated on ejectile for sector <i>i</i> = 0, 1, 2, 3
-      * `pE_theta_recoil_sec<i>i</i>` - Particle energy singles, gated on recoil for sector <i>i</i> = 0, 1, 2, 3
-      * `pE_dE_<i>i</i>` - Particle energy total versus energy loss for CD <i>i</i> = 0 (forward), 1 (backward).
-      * `pE_dE_<i>i</i>_coinc` - Particle energy total versus energy loss for CD<i>i</i> = 0 (forward), 1 (backward), coincident with a gamma-ray
-      * `pE_dE_<i>i</i>_cut` - Particle energy total versus energy loss for CD <i>i</i> = 0 (forward), 1 (backward), after transfer cut applied
-      * `pE_dE_<i>i</i>_<i>j</i>` - Particle energy total versus energy loss for CD <i>i</i> = 0 (forward), 1 (backward), sector <i>j</i> = 0, 1, 2, 3
-      * `pE_dE_<i>i</i>_<i>j</i>_coinc` - Particle energy total versus energy loss for CD <i>i</i> = 0 (forward), 1 (backward), sector <i>j</i> = 0, 1, 2, 3, coincident with a gamma-ray
-      * `pE_dE_<i>i</i>_<i>j</i>_cut` - Particle energy total versus energy loss for CD <i>i</i> = 0 (forward), 1 (backward), sector <i>j</i> = 0, 1, 2, 3, after transfer cut applied
+      * `pE_theta_sec<i>` - Particle energy singles for sector `<i>` = 0, 1, 2, 3
+      * `pE_theta_coinc_sec<i>` - Particle energy in coincidence with a gamma ray for sector `<i>` = 0, 1, 2, 3
+      * `pE_theta_ejectile_sec<i>` - Particle energy singles, gated on ejectile for sector `<i>` = 0, 1, 2, 3
+      * `pE_theta_recoil_sec<i>i` - Particle energy singles, gated on recoil for sector `<i>` = 0, 1, 2, 3
+      * `pE_dE_<i>` - Particle energy total versus energy loss for CD `<i>` = 0 (forward), 1 (backward).
+      * `pE_dE_<i>_coinc` - Particle energy total versus energy loss for CD `<i>` = 0 (forward), 1 (backward), coincident with a gamma-ray
+      * `pE_dE_<i>_cut` - Particle energy total versus energy loss for CD `<i>` = 0 (forward), 1 (backward), after transfer cut applied
+      * `pE_dE_<i>_<j>` - Particle energy total versus energy loss for CD `<i>` = 0 (forward), 1 (backward), sector `<j>` = 0, 1, 2, 3
+      * `pE_dE_<i>_<j>_coinc` - Particle energy total versus energy loss for CD `<i>` = 0 (forward), 1 (backward), sector `<j>` = 0, 1, 2, 3, coincident with a gamma-ray
+      * `pE_dE_<i>_<j>_cut` - Particle energy total versus energy loss for CD `<i>` = 0 (forward), 1 (backward), sector `<j>` = 0, 1, 2, 3, after transfer cut applied
       * `pBeta_theta_ejectile`   Reconstructed ejectile velocity
       * `pBeta_theta_recoil`   Reconstructed recoil velocity
       * `particle_xy_map_forward` - Particle X-Y hit map (&theta; &lt; 90)
@@ -130,8 +130,8 @@ The final histogram file has several directories of histograms. Some may be abse
       * `aaE_recoil_dc_ejectile` - Gamma-gamma matrix with addback, gated on the recoil, Doppler corrected for the ejectile with random subtraction
       * `aaE_recoil_dc_recoil` - Gamma-gamma matrix with addback, gated on the recoil, Doppler corrected for the recoil with random subtraction
    * <nop>`SegmentPhiDetermination`
-      * `gE_vs_phi_dc_ejectile_seg`<i>i</i> - Gamma-ray energy versus segment phi angle, Doppler corrected for the ejectile with random subtraction for segment <i>i</i> = 0...167
-      * `gE_vs_phi_dc_recoil_seg`<i>i</i> - Gamma-ray energy versus segment phi angle, Doppler corrected for the recoil with random subtraction for segment <i>i</i> = 0...167
+      * `gE_vs_phi_dc_ejectile_seg<i>` - Gamma-ray energy versus segment phi angle, Doppler corrected for the ejectile with random subtraction for segment `<i>` = 0...167
+      * `gE_vs_phi_dc_recoil_seg<i>` - Gamma-ray energy versus segment phi angle, Doppler corrected for the recoil with random subtraction for segment `<i>` = 0...167
    * <nop>`ElectronParticleCoincidences`
       *  `eE_prompt` - Electron energy in prompt coincide with any particle
       *  `eE_prompt_1p` - Electron energy in prompt coincide with just 1 particle
@@ -177,12 +177,12 @@ The final histogram file has several directories of histograms. Some may be abse
       *  `eaE_recoil_dc_none` - Electron-gamma matrix with addback, gated on the recoil with random subtraction
       *  `eaE_recoil_dc_ejectile` - Electron-gamma matrix with addback, gated on the recoil, Doppler corrected for the ejectile with random subtraction
       *  `eaE_recoil_dc_recoil` - Electron-gamma matrix with addback, gated on the recoil, Doppler corrected for the recoil with random subtraction
-   * <nop>IonChamber
+   * <nop>`IonChamber`
       * `ic_dE` - Ionisation chamber (gas)
       * `ic_E` - Ionisation chamber (Si)
       * `ic_dE_E` - Ionisation chamber (2-D)
-   * <nop>BeamDump
+   * <nop>`BeamDump`
       * `bdE_singles` - Beam-dump gamma-ray energy singles
       * `bd_bd_td` - Beam-dump - beam-dump time difference
       * `bdE_bdE` - Beam-dump gamma-ray coincidence matrix
-      * `bdE_singles_det`<i>i</i> - Beam-dump gamma-ray energy singles in detector <i>i</i>
+      * `bdE_singles_det<i>` - Beam-dump gamma-ray energy singles in detector `<i>`
