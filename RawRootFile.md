@@ -9,7 +9,7 @@ With the old DAQ, we have instead a TDirectory for each dgf and another for each
 There are three TTree instances:
 
 * mb - hits in the order they were in the data stream (i.e. not time ordered). Normally this is emptied after the time-ordering is performed. This tree has elements "data" of type [[MiniballDataPackets]].
-* mb_sort - the same as mb but time ordered. Normally this is where the useful data is. This tree has elements "data" of type [[MiniballDataPackets]].
-* mbsinfo - MBS info. This tree has elements "mbsinfo" of type [[MBSInfoPackets]] which is only relevant for the MBS-based FEBEX DAQ, which was run during the 2022 physics campaign.
+* mb_sort - the same as mb but time ordered. Normally this is where the useful data is. This tree has elements "data" of type [MiniballDataPackets](https://miniball.github.io/MiniballSort/classMiniballDataPackets.html).
+* mbsinfo - MBS info. This tree has elements "mbsinfo" of type [MBSInfoPackets](https://miniball.github.io/MiniballSort/classMiniballInfoPackets.html) which is only relevant for the MBS-based FEBEX DAQ, which was run during the 2022 physics campaign.
 
 The file also has a hit time distribution histogram.
