@@ -35,7 +35,7 @@
     * 0 = use angles and two-body kinematics at the centre of the target,
     * 1 = like 0, but corrected for energy loss though the back of the target,
     * 2 = use energy of particle in the CD detector,
-    * 3 = like 2, but corrected for energy loss in dead-layer and back of the target
+    * 3 = like 2, but corrected for energy loss in dead-layer
 
 * `LaserMode` - laser mode (default = 2) - note that on and off may be inverted by hardware
     * 0 = only laser off,
