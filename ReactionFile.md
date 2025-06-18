@@ -32,10 +32,12 @@
 ### Modes
 
 * `DopplerMode` - different modes for doppler correction (default = 1)
-    * 0 = use angles and two-body kinematics at the centre of the target,
-    * 1 = like 0, but corrected for energy loss though the back of the target,
-    * 2 = use energy of particle in the CD detector,
-    * 3 = like 2, but corrected for energy loss in dead-layer
+    * 0 = use angles and two-body kinematics at the centre of the target
+    * 1 = like 0, but corrected for energy loss though the back of the target (plunger experiment: energy after target)
+    * 2 = use energy of particle in the CD detector
+    * 3 = like 2, but corrected for energy loss in dead-layer (plunger experiment: energy after degrader)
+    * 4 = like 1, but corrected for energy loss in degrader (plunger experiment: energy after degrader)
+    * 5 = like 3, but corrected for energy loss in degrader (plunger experiment: energy after target)
 
 * `LaserMode` - laser mode (default = 2) - note that on and off may be inverted by hardware
     * 0 = only laser off,
