@@ -21,6 +21,32 @@
 * `RecoilZ` - atomic number of recoil
 * `RecoilEx` - excitation energy of a state in the recoil [keV]
 
+### Target geometry
+* `TargetThickness` - target thickness [mg/cm^2]
+* `TargetOffset.X` - offset of target in vertical direction [mm] (default = 0)
+* `TargetOffset.Y` - offset of target in horizontal y direction [mm] (default = 0)
+* `TargetOffset.Z` - offset of target along beam direction [mm] (default = 0)
+* `DegraderThickness` -	thickness of the degrader foil in plunger runs [mg/cm2] (default = -1.0; a negative value means degrader is ignored)
+* `DegraderMaterial` - a string containing the material that matches the SRIM file for energy loss, usually an isotope name (default: 197Au)
+
+
+### Miniball geometry
+* `MiniballGeometry.Type` - (default = 1)
+* `MiniballCluster_<i>.R` - distance of tip of `<i>`th cluster to target [mm]
+* `MiniballCluster_<i>.Theta` - theta angle of `<i>`th cluster [deg]
+* `MiniballCluster_<i>.Phi` - phi angle of `<i>`th cluster [deg]
+* `MiniballCluster_<i>.Alpha` - alpha angle of `<i>`th cluster [deg]
+
+### Spede geometry
+* `Spede.Distance` - distance to target [mm] (default = -30) negative = backwards direction
+* `Spede.PhiOffset` - phi rotation [deg] (default = 0)
+
+### CD geometry
+* `CD_<i>.Distance` - distance beween target and `<i>`th CD [mm]
+* `CD_<i>.PhiOffset` - rotation of `<i>`th CD around beam axis [deg]
+* `CD_<i>.DeadLayer` - dead layer of `<i>`th CD [mm] (default = 0.0007)
+
+
 ### Cuts - these are root TCut instances in a .root file
 * `EjectileCut.File` - filename containing cut
 * `EjectileCut.Name` - name of cut (default = "CUTG")
@@ -53,6 +79,12 @@
 * `T1.Cut` - boolean to select whether there's a cut on time between T1 and EBIS
 * `T1.Min` - start of T1 cut [ns] (default = 0)
 * `T1.Max` - end of T1 cut [ns] (default = 1.2e9)
+
+### Event processing options
+* `Events.ParticleGammaOnly` - only include events with particle-gamma coincidences when reading from events tree (default: false)
+* `Events.CdPadCoincidence` - only include particle events with CD-Pad coincidences when reading from events tree (default: false)
+* `Events.CdPadVeto` - only include particle events without CD-Pad coincidences (veto) when reading from events tree (default: false)
+
 
 ### Histogramming options
 * `Events.ParticleGammaOnly` - boolean: if true, only particle gamma coincidences are histogrammed (default = false)
@@ -106,24 +138,3 @@
 * `ParticleElectron_RandomTime.Max` - upper limit for particle-electron random window [ns] (default = 800)
 * `ParticleElectron_FillRatio` - factor to prompt to random for particle-electron
 
-### CD geometry
-* `CD_<i>.Distance` - distance beween target and `<i>`th CD [mm]
-* `CD_<i>.PhiOffset` - rotation of `<i>`th CD around beam axis [deg]
-* `CD_<i>.DeadLayer` - dead layer of `<i>`th CD [mm] (default = 0.0007)
-
-### Target geometry
-* `TargetThickness` - target thickness [mg/cm^2]
-* `TargetOffset.X` - offset of target in vertical direction [mm] (default = 0)
-* `TargetOffset.Y` - offset of target in horizontal y direction [mm] (default = 0)
-* `TargetOffset.Z` - offset of target along beam direction [mm] (default = 0)
-
-### Miniball geometry
-* `MiniballGeometry.Type` - (default = 1)
-* `MiniballCluster_<i>.R` - distance of tip of `<i>`th cluster to target [mm]
-* `MiniballCluster_<i>.Theta` - theta angle of `<i>`th cluster [deg]
-* `MiniballCluster_<i>.Phi` - phi angle of `<i>`th cluster [deg]
-* `MiniballCluster_<i>.Alpha` - alpha angle of `<i>`th cluster [deg]
-
-### Spede geometry
-* `Spede.Distance` - distance to target [mm] (default = -30) negative = backwards direction
-* `Spede.PhiOffset` - phi rotation [deg] (default = 0)
