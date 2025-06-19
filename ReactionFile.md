@@ -81,13 +81,12 @@
 * `T1.Max` - end of T1 cut [ns] (default = 1.2e9)
 
 ### Event processing options
-* `Events.ParticleGammaOnly` - only include events with particle-gamma coincidences when reading from events tree (default: false)
-* `Events.CdPadCoincidence` - only include particle events with CD-Pad coincidences when reading from events tree (default: false)
-* `Events.CdPadVeto` - only include particle events without CD-Pad coincidences (veto) when reading from events tree (default: false)
+* `Events.ParticleGammaOnly` - boolean: if true, only include events with particle-gamma coincidences when reading from events tree (default: false)
+* `Events.CdPadCoincidence` - boolean: if true, only include particle events with CD-Pad coincidences when reading from events tree (default: false)
+* `Events.CdPadVeto` - boolean: if true, only include particle events without CD-Pad coincidences (veto) when reading from events tree (default: false)
 
 
 ### Histogramming options
-* `Events.ParticleGammaOnly` - boolean: if true, only particle gamma coincidences are histogrammed (default = false)
 * `Histograms.SegmentPhi` - boolean: if true turn on histograms for segment phi (default = false)
 * `Histograms.ByCrystal` - boolean: if true turn on histograms by crystal (default = false)
 * `Histograms.BySector` - boolean: if true turn on sector-by-sector histograms for particles (default = false)
