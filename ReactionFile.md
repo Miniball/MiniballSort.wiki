@@ -42,7 +42,8 @@
 * `Spede.PhiOffset` - phi rotation [deg] (default = 0)
 
 ### CD geometry
-* `CD_<i>.Distance` - distance beween target and `<i>`th CD [mm]
+Two CD's would be possible, one forwards and one backwards, denoted by the index `<i>`.
+* `CD_<i>.Distance` - distance beween target and `<i>`th CD [mm]. Positive = foward direction; negative = backwards direction.
 * `CD_<i>.PhiOffset` - rotation of `<i>`th CD around beam axis [deg]
 * `CD_<i>.DeadLayer` - dead layer of `<i>`th CD [mm] (default = 0.0007)
 
