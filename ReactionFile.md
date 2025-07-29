@@ -94,6 +94,8 @@
 
 
 ### Histogramming options
+* `Histograms.WithoutAddback` - boolean: if true turn on/off the making of histograms for gamma-rays without addback (default = true)
+* `Histograms.WithAddback` - boolean: if true turn on/off the making of histograms for gamma-rays with addback (default = false)
 * `Histograms.SegmentPhi` - boolean: if true turn on histograms for segment phi (default = false)
 * `Histograms.ByCrystal` - boolean: if true turn on histograms by crystal (default = false)
 * `Histograms.BySector` - boolean: if true turn on sector-by-sector histograms for particles (default = false)
