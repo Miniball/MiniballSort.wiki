@@ -54,6 +54,9 @@
 * `RecoilCut.Name` - name of cut (default = "CUTG")
 * `TransferCut.File` - filename containing cut
 * `TransferCut.Name` - name of cut (default = "CUTG")
+* `TransferCut.X` - definition of the x-axis for the cut [dE, E or theta] (default = E)
+* `TransferCut.Y` - definition of the y-axis for the cut [dE, E or theta] (default = dE)
+
 
 ### Modes
 
@@ -84,6 +87,10 @@
 * `Events.ParticleGammaOnly` - boolean: if true, only include events with particle-gamma coincidences when reading from events tree (default: false)
 * `Events.CdPadCoincidence` - boolean: if true, only include particle events with CD-Pad coincidences when reading from events tree (default: false)
 * `Events.CdPadVeto` - boolean: if true, only include particle events without CD-Pad coincidences (veto) when reading from events tree (default: false)
+* `Events.GammaUseSegmentEnergy` - boolean: if true, use the segment sum energy rather than the core energy for the gamma-rays
+* `Events.GammaWithSegment` - boolean: if true, only include gamma-ray events with a matching segment, i.e. reject core-only gammas
+* `Events.GammaMaxSegmentMultiplicity` - integer: maximum number segments hit for a gamma-ray to be included (e.g. all segments of a cluster = 18)
+* `Events.GammaCoreSegmentEnergyDifference` - boolean: if true, only include gamma-ray events with a segment-core energy difference less than this
 
 
 ### Histogramming options
