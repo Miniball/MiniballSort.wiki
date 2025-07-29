@@ -87,10 +87,10 @@
 * `Events.ParticleGammaOnly` - boolean: if true, only include events with particle-gamma coincidences when reading from events tree (default: false)
 * `Events.CdPadCoincidence` - boolean: if true, only include particle events with CD-Pad coincidences when reading from events tree (default: false)
 * `Events.CdPadVeto` - boolean: if true, only include particle events without CD-Pad coincidences (veto) when reading from events tree (default: false)
-* `Events.GammaUseSegmentEnergy` - boolean: if true, use the segment sum energy rather than the core energy for the gamma-rays
-* `Events.GammaWithSegment` - boolean: if true, only include gamma-ray events with a matching segment, i.e. reject core-only gammas
-* `Events.GammaMaxSegmentMultiplicity` - integer: maximum number segments hit for a gamma-ray to be included (e.g. all segments of a cluster = 18)
-* `Events.GammaCoreSegmentEnergyDifference` - boolean: if true, only include gamma-ray events with a segment-core energy difference less than this
+* `Events.GammaUseSegmentEnergy` - boolean: if true, use the segment sum energy rather than the core energy for the gamma-rays (default: false)
+* `Events.GammaWithSegment` - boolean: if true, only include gamma-ray events with a matching segment, i.e. reject core-only gammas (default: false)
+* `Events.GammaMaxSegmentMultiplicity` - integer: maximum number segments hit for a gamma-ray to be included (default: 99, e.g. all segments of a cluster = 18)
+* `Events.GammaCoreSegmentEnergyDifference` - boolean: if true, only include gamma-ray events with a segment-core energy difference less than this (default: false)
 
 
 ### Histogramming options
