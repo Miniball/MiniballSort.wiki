@@ -4,7 +4,7 @@
 * `BeamA` - atomic mass of beam
 * `BeamZ` - atomic number of beam
 * `BeamEx` - excitation energy of a state in the beam [keV]
-* `BeamE` - beam energy [keV]
+* `BeamE` - beam energy [keV/u]
 
 ### Target parameters
 * `TargetA` - atomic mass of target
