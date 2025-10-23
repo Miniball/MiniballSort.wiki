@@ -20,3 +20,4 @@
 
 ## User guides
 ### [How to determine the Miniball angles](How-to-determine-the-Miniball-angles)
+### [How to calibrate the CD](How-to-calibrate-the-CD)
