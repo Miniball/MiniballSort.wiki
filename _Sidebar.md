@@ -16,7 +16,7 @@
 ## Output files
 ### [Raw ROOT file](RawRootFile)
 ### [Events ROOT file](EventRootFile)
-### [Histrograms ROOT file](HistRootFile)
+### [Histograms ROOT file](HistRootFile)
 
 ## User guides
 ### [How to calibrate the Miniball detectors](How-to-calibrate-the-Miniball-detectors)
