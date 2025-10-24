@@ -5,7 +5,7 @@ Run the code and add the `-cdcal` flag, which will produce a single output file 
 * calibrated p-side energy versus the raw n-side ADC value - `cd_pen_nQ`
 * raw p-side ADC value versus the calibrated n-side energy - `cd_pQ_nen`
 
-It is recommended to use an `EventWindow` value of around 300 ns to optimise the identification of coincident hits in the CD. It is not necessary for this to be larger, for example the default value is 3 µs, since we are not trying to correlate multiple different detector types or across crates/DAQs.
+It is recommended to use an `EventWindow` value of around 300 ns in the [settings file](SettingsFile) to optimise the identification of coincident hits in the CD. It is not necessary for this to be larger, for example the default value is 3 µs, since we are not trying to correlate multiple different detector types or across crates/DAQs.
 
 For this, any and all data can be used at the same time, as long as they are from the same experimental period with the same preamp configuration and DAQ parameters. This means you can, and probably should, some data from different beam and target combinations to improve the sensitivity of the method.
 
