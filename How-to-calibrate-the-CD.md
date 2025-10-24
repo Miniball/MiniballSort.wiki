@@ -1,13 +1,20 @@
-## Obtaining a relative calibration of all strips
+## Sorting the data
 
 Run the code and add the `-cdcal` flag, which will produce a single output file containing a series of 2D histograms for each and every *pixel* of the CD detector, i.e. a single n-side strip versus a single p-side strip. Use `-o <filename.root>` to set the output filename. Each pixel is labelled by which CD you are using (0 for forwards, 1 for backwards), the quadrant (0-3) and both the p-side (0-15) and n-side (0-23) strip IDs. There are 3 histograms per pixel:
 * calibrated p-side energy versus the calibrated n-side energy - `cd_pen_nen`
 * calibrated p-side energy versus the raw n-side ADC value - `cd_pen_nQ`
 * raw p-side ADC value versus the calibrated n-side energy - `cd_pQ_nen`
 
-In this part, we need Nigel's magic... Stay tuned!
+It is recommended to use an `EventWindow` value of around 300 ns to optimise the identification of coincident hits in the CD. It is not necessary for this to be larger, for example the default value is 3 µs, since we are not trying to correlate multiple different detector types or across crates/DAQs.
 
 For this, any and all data can be used at the same time, as long as they are from the same experimental period with the same preamp configuration and DAQ parameters. This means you can, and probably should, some data from different beam and target combinations to improve the sensitivity of the method.
+
+
+## Obtaining a relative calibration of all strips
+
+In this next part, we need Nigel's magic... Stay tuned!
+
+
 
 ## Scaling to an absolute calibration
 
