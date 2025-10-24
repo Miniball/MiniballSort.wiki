@@ -12,3 +12,13 @@ Not all features of the old DAQ have yet been implemented, but if you have an ol
 There is a [Wiki](https://github.com/Miniball/MiniballSort/wiki) page for this code, giving some more detailed instructions of how to analyse data. You can also find [Doxygen documentation](https://miniball.github.io/MiniballSort/) for a deeper understanding of the different classes and functions in the code.
 
 Please cite the code using the DOI if you use it for your publications: [doi:10.5281/zenodo.7867979](http://doi.org/10.5281/zenodo.7867978).
+
+
+## User guides
+### [How to calibrate the Miniball detectors](How-to-calibrate-the-Miniball-detectors)
+### [How to calibrate the CD](How-to-calibrate-the-CD)
+### [How to determine the Miniball angles](How-to-determine-the-Miniball-angles)
+### [How to determine the CD to target distance](How-to-determine-the-CD-to-target-distance)
+### [How to apply particle gates in Coulex](How-to-apply-particle-gates-in-Coulex)
+### [How to apply particle gates in transfer](How-to-apply-particle-gates-in-transfer)
+### [How to extract Coulex yields](How-to-extract-Coulex-yields)
