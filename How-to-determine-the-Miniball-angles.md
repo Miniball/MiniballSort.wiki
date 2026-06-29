@@ -1,4 +1,4 @@
-The Miniball detector angles and segment positions are constrained using the 22Ne(d,n)23Na reaction. Data is usually taken as a calibration before or after a campaign of experiments in which the orientation of the Miniball clusters remains the same. You should download this data and make sure you have a correct energy calibration and mapping of any segment swaps.
+The Miniball detector angles and segment positions are constrained using the 22Ne(d,n)23Na reaction. Data is usually taken as a calibration before or after a campaign of experiments in which the orientation of the Miniball clusters remains the same. You should download this data and make sure you have a correct energy calibration and mapping of any segment swaps. In particular, since it relies on determining the segment with the greatest energy deposition, it is important to ensure that dead channels have an explicit calibration and threshold that prevents them being counted. The default gain and threshold is not enough for this.
 
 
 ## Analysis process
