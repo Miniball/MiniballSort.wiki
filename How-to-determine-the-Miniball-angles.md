@@ -37,7 +37,7 @@ One can also see representations of the segment positions in the theta-phi plane
 
 ### Constrain the phi angles of the segments
 
-A further constraint on the angle fit can come from the phi angle of the segments. This cannot be independently determined using the 22Ne(d,n) data, so you must use some Coulex data to do this, e.g. 22Ne on 196Pt, or your favourite RIB experiment. You can sort determine the phi angle from the data by setting the `Histograms.SegmentPhi` option in the reaction file to `true` and finding the optimal energy resolution for each and every segment.
+A further constraint on the angle fit can come from the phi angle of the segments. This cannot be independently determined using the 22Ne(d,n) data, so you must use some Coulex data to do this, e.g. 22Ne on 196Pt, or your favourite RIB experiment. You can sort determine the phi angle from the data by setting the `Histograms.SegmentPhi` option in the reaction file to `true` and finding the optimal energy resolution for each and every segment with the script `get_segment_phi.cc`.
 
 These contraints can be added to the `-angledata` input file for each segment, so that it has the following format:
 ```
